@@ -1,6 +1,6 @@
 # Cyber Security Test Bench
 
-## Structure
+## Requirements
 
 - **HAL**: 벤더 SDK 차이를 상위에서 완전히 숨김 (Strategy + Factory 패턴)
 - **컨텍스트 매니저**: Python `__enter__`/`__exit__` (또는 `contextlib.contextmanager`)를 통해 장치 open/close, lock 획득/해제를 언어 차원에서 강제
